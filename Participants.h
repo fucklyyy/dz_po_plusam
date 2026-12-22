@@ -6,6 +6,7 @@
 
 #include "Haffman.h"
 #include "Deflate.h"
+#include "RLE.h"
 
 struct Algorithm {
     std::string name;
@@ -18,5 +19,6 @@ inline std::vector<Algorithm> GetAlgorithms() {
         {"Arithmetic", arithmetic_compress, arithmetic_decompress},
         {"Haffman", haffman_compress, haffman_decompress},
         {"DEFLATE", deflate_compress, deflate_decompress},
+        {"RLE", rle_compress, rle_decompress},
     };
 }
