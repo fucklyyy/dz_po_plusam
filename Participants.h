@@ -3,7 +3,9 @@
 #include <cstdint>
 #include <string>
 #include "Arithmetic.h"
+
 #include "Haffman.h"
+#include "Deflate.h"
 
 struct Algorithm {
     std::string name;
@@ -15,5 +17,6 @@ inline std::vector<Algorithm> GetAlgorithms() {
     return {
         {"Arithmetic", arithmetic_compress, arithmetic_decompress},
         {"Haffman", haffman_compress, haffman_decompress},
+        {"DEFLATE", deflate_compress, deflate_decompress},
     };
 }
